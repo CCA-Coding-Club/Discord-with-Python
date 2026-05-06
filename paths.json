@@ -1,0 +1,9 @@
+[
+  {
+    "id": "discord-python",
+    "title": "Discord Bots with Python",
+    "description": "Learn to build Discord bots from scratch using Python and discord.py, from initial setup through organising your code with Cogs.",
+    "icon": "🤖",
+    "nodeCount": 7
+  }
+]
